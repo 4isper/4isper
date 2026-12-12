@@ -60,7 +60,10 @@
       <a href="https://apkpure.com/p/com.m4isper.contactsapp"><b><img src="assets/contacts.png" width="26" valign="middle" alt=""> Contacts</b></a><br>
       <sub>Contacts manager — groups, duplicate merge, vCard/QR sharing, PIN lock</sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://apkpure.com/p/com.m4isper.myjournaling"><b><img src="assets/myjournaling.png" width="26" valign="middle" alt=""> My Journaling</b></a><br>
+      <sub>Private encrypted journal — moods, photos, voice notes, streaks and year in review</sub>
+    </td>
   </tr>
 </table>
 
